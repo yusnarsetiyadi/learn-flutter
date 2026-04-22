@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "103563017974",
+    "project_id": "my-firebase-55925",
+    "storage_bucket": "my-firebase-55925.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:103563017974:android:b444bf1a40ba73993676d7",
+        "android_client_info": {
+          "package_name": "com.example.my_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk5BCZCLfMMqNLhjJvKKNj-qqmmsjnXx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
